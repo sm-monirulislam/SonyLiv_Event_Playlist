@@ -3,31 +3,22 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-11-29 22:00:20 (BD Time)
-#  Channels Count: 8
+#  Last Updated: 2026-11-29 23:00:19 (BD Time)
+#  Channels Count: 5
 #=================================
 
 #EXTINF:-1 tvg-id="1090557266_ENG" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796014020~acl=/*~id=85621735630715398108154913457695~hmac=2210b5ac93f245060dd619b71a7a5bbde43056adcfb9a10688b545746e4e0cca
 
 #EXTINF:-1 tvg-id="1090557266_HIN" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796014020~acl=/*~id=85621735630715398108154913457695~hmac=2210b5ac93f245060dd619b71a7a5bbde43056adcfb9a10688b545746e4e0cca
 
 #EXTINF:-1 tvg-id="1090557266_TAM" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796014020~acl=/*~id=85621735630715398108154913457695~hmac=2210b5ac93f245060dd619b71a7a5bbde43056adcfb9a10688b545746e4e0cca
 
 #EXTINF:-1 tvg-id="1090557266_TEL" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796014020~acl=/*~id=85621735630715398108154913457695~hmac=2210b5ac93f245060dd619b71a7a5bbde43056adcfb9a10688b545746e4e0cca
 
 #EXTINF:-1 tvg-id="1090557266_KAN" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
-
-#EXTINF:-1 tvg-id="1090557252_ENG" tvg-name="East Bengal FC vs Mohun Bagan Super Giant - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029521/1795039582000388_ISL26_EBFC_vs_Mohun_Bagan_Super_Giant_landscape_thumb.jpg" group-title="Football",East Bengal FC vs Mohun Bagan Super Giant - 29 Nov 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
-
-#EXTINF:-1 tvg-id="1090557252_HIN" tvg-name="East Bengal FC vs Mohun Bagan Super Giant - 29 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029521/1795039582000388_ISL26_EBFC_vs_Mohun_Bagan_Super_Giant_landscape_thumb.jpg" group-title="Football",East Bengal FC vs Mohun Bagan Super Giant - 29 Nov 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
-
-#EXTINF:-1 tvg-id="1090557252_BEN" tvg-name="East Bengal FC vs Mohun Bagan Super Giant - 29 Nov 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029521/1795039582000388_ISL26_EBFC_vs_Mohun_Bagan_Super_Giant_landscape_thumb.jpg" group-title="Football",East Bengal FC vs Mohun Bagan Super Giant - 29 Nov 2026 [BEN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive2911/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796010374~acl=/*~id=39236374989966375971166691319071~hmac=7386c2a6ba9e0b03d203ea175e176d430f49342e02f748e6b26ae2178a947bb0
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796014020~acl=/*~id=85621735630715398108154913457695~hmac=2210b5ac93f245060dd619b71a7a5bbde43056adcfb9a10688b545746e4e0cca
 

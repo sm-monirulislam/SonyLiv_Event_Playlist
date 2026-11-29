@@ -3,7 +3,25 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-11-29 15:00:20 (BD Time)
-#  Channels Count: 0
+#  Last Updated: 2026-11-29 16:00:23 (BD Time)
+#  Channels Count: 6
 #=================================
+
+#EXTINF:-1 tvg-id="1090557266_ENG" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583
+
+#EXTINF:-1 tvg-id="1090557266_HIN" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583
+
+#EXTINF:-1 tvg-id="1090557266_TAM" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM]
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583
+
+#EXTINF:-1 tvg-id="1090557266_TEL" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL]
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583
+
+#EXTINF:-1 tvg-id="1090557266_KAN" tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583
+
+#EXTINF:-1 tvg-id="1090557244_ENG" tvg-name="Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg" group-title="Sailing",Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583
 

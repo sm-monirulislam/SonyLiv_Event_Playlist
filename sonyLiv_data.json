@@ -2,9 +2,9 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "04:00:23 PM 29-11-2026",
-    "total_matches": 8,
-    "live_match": 6,
+    "last_update_time": "05:00:23 PM 29-11-2026",
+    "total_matches": 11,
+    "live_match": 9,
     "matches": [
         {
             "event_category": "Cricket",
@@ -15,7 +15,7 @@
             "event_name": "ACC Men's Asia Cup Rising Stars 2026",
             "match_name": "Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
         },
         {
             "event_category": "Cricket",
@@ -26,7 +26,7 @@
             "event_name": "ACC Men's Asia Cup Rising Stars 2026",
             "match_name": "Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
         },
         {
             "event_category": "Cricket",
@@ -37,7 +37,7 @@
             "event_name": "ACC Men's Asia Cup Rising Stars 2026",
             "match_name": "Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
         },
         {
             "event_category": "Cricket",
@@ -48,7 +48,7 @@
             "event_name": "ACC Men's Asia Cup Rising Stars 2026",
             "match_name": "Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
         },
         {
             "event_category": "Cricket",
@@ -59,7 +59,40 @@
             "event_name": "ACC Men's Asia Cup Rising Stars 2026",
             "match_name": "Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090557249_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "FC Goa vs Kerala Blasters FC - 29 Nov 2026 [ENG]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090557249_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "FC Goa vs Kerala Blasters FC - 29 Nov 2026 [HIN]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090557249_MAL",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "MAL",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "FC Goa vs Kerala Blasters FC - 29 Nov 2026 [MAL]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2911/MAL/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
         },
         {
             "event_category": "Sailing",
@@ -70,7 +103,7 @@
             "event_name": "Sail GP 2026",
             "match_name": "Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795989015~acl=/*~id=60171060797473537210094736255045~hmac=0e43c0f369e8db3922d421b3b1187b8143804afccbc60ab50308080bf980f583"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795992676~acl=/*~id=07733249745928945165922619856876~hmac=4b459712d703fd62d01e4201a2aaad8ba4c332d3de9389b07cdf5d1d515acc12"
         },
         {
             "event_category": "Football",

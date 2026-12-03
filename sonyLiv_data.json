@@ -2,21 +2,10 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "08:07:38 PM 03-12-2026",
+    "last_update_time": "09:00:21 PM 03-12-2026",
     "total_matches": 8,
-    "live_match": 1,
+    "live_match": 0,
     "matches": [
-        {
-            "event_category": "Golf",
-            "contentId": "1090557876_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg",
-            "broadcast_channel": "LIV",
-            "audioLanguageName": "ENG",
-            "event_name": "DP World Tour",
-            "match_name": "Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796349467~acl=/*~id=78366417138980906889297419894806~hmac=ebee0dd52dc0c7901811f2dfc9ff2f196d2a037cce80c28c12bfe6628fd30766"
-        },
         {
             "event_category": "Football",
             "contentId": 1090557870,
@@ -84,6 +73,16 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes",
+            "status": "Upcoming",
+            "stream_link": ""
+        },
+        {
+            "event_category": "Football",
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030564/17963026022311_ISL_promo_thumb_landscape.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27",
             "status": "Upcoming",
             "stream_link": ""
         }

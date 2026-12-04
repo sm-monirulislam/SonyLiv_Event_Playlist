@@ -2,9 +2,9 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "09:00:30 PM 04-12-2026",
-    "total_matches": 15,
-    "live_match": 5,
+    "last_update_time": "10:00:23 PM 04-12-2026",
+    "total_matches": 14,
+    "live_match": 4,
     "matches": [
         {
             "event_category": "Football",
@@ -15,7 +15,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "East Bengal FC vs Punjab FC - 4 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         },
         {
             "event_category": "Football",
@@ -26,7 +26,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "East Bengal FC vs Punjab FC - 4 Dec 2026 [HIN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         },
         {
             "event_category": "Football",
@@ -37,7 +37,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "East Bengal FC vs Punjab FC - 4 Dec 2026 [BEN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         },
         {
             "event_category": "Boxing",
@@ -48,18 +48,7 @@
             "event_name": "Zuffa Boxing",
             "match_name": "Prelims & Main Card - 4 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
-        },
-        {
-            "event_category": "Golf",
-            "contentId": "1090557879_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
-            "broadcast_channel": "LIV",
-            "audioLanguageName": "ENG",
-            "event_name": "DP World Tour",
-            "match_name": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796439163~acl=/*~id=58050572704347761616977232466920~hmac=45fa60d8f78e5f3293361f6c1373ae0ddd671aec837a867a5d672827b430afd0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796442806~acl=/*~id=36537238850353560477061674601015~hmac=01dbf3620dc7000bafbe278e7d286e53af7c125ee49a314e54c95a1d9541b85c"
         },
         {
             "event_category": "Football",

@@ -2,8 +2,8 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "11:00:20 AM 04-12-2026",
-    "total_matches": 10,
+    "last_update_time": "12:00:16 PM 04-12-2026",
+    "total_matches": 11,
     "live_match": 1,
     "matches": [
         {
@@ -15,7 +15,7 @@
             "event_name": "DP World Tour",
             "match_name": "Capital.com Australian Open - Day 2 - 4 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Cap0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796403368~acl=/*~id=19824328922066692614710056932956~hmac=0643ae4666bdb0cc29893e0296ddc7b709ff109943c51aeb57f4668dcbefb098"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Cap0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796407005~acl=/*~id=49569967359291460559744489910725~hmac=2462ae3e11ccdfe469302829dcc128e737d4cc538282cee03fb011bae2beeb36"
         },
         {
             "event_category": "Football",
@@ -104,6 +104,16 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes",
+            "status": "Upcoming",
+            "stream_link": ""
+        },
+        {
+            "event_category": "Cricket",
+            "contentId": 1090558174,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - DP World Asia Cup 2027",
             "status": "Upcoming",
             "stream_link": ""
         }

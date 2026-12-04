@@ -2,21 +2,10 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "02:00:22 AM 05-12-2026",
-    "total_matches": 11,
-    "live_match": 1,
+    "last_update_time": "03:00:18 AM 05-12-2026",
+    "total_matches": 10,
+    "live_match": 0,
     "matches": [
-        {
-            "event_category": "Boxing",
-            "contentId": "1090558134_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 1",
-            "audioLanguageName": "ENG",
-            "event_name": "Zuffa Boxing",
-            "match_name": "Prelims & Main Card - 4 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796457346~acl=/*~id=62101588217183729482702358291519~hmac=3409796e445fd7e07ef43191293619133316fa2d0ae53f573fa8cdcf2abc962a"
-        },
         {
             "event_category": "Football",
             "contentId": 1090557870,

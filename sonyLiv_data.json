@@ -2,7 +2,7 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "05:00:19 PM 04-12-2026",
+    "last_update_time": "06:00:23 PM 04-12-2026",
     "total_matches": 13,
     "live_match": 3,
     "matches": [
@@ -15,7 +15,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Odisha FC vs Bengaluru FC - 4 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796425176~acl=/*~id=67870883550799572016590739320541~hmac=6cc6bf941ee27f3b26f7c777e16b21f5db8647644ba701ce8edb38e0cedc5ff6"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796428210~acl=/*~id=90133313488246413896680478859813~hmac=e2252bcf2ef5935a9efe982b2c9baea880fdbe917cd1c6a700cb07e6c7517cff"
         },
         {
             "event_category": "Football",
@@ -26,7 +26,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Odisha FC vs Bengaluru FC - 4 Dec 2026 [HIN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796425176~acl=/*~id=67870883550799572016590739320541~hmac=6cc6bf941ee27f3b26f7c777e16b21f5db8647644ba701ce8edb38e0cedc5ff6"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796428210~acl=/*~id=90133313488246413896680478859813~hmac=e2252bcf2ef5935a9efe982b2c9baea880fdbe917cd1c6a700cb07e6c7517cff"
         },
         {
             "event_category": "Golf",
@@ -37,7 +37,7 @@
             "event_name": "DP World Tour",
             "match_name": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796425176~acl=/*~id=67870883550799572016590739320541~hmac=6cc6bf941ee27f3b26f7c777e16b21f5db8647644ba701ce8edb38e0cedc5ff6"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796428210~acl=/*~id=90133313488246413896680478859813~hmac=e2252bcf2ef5935a9efe982b2c9baea880fdbe917cd1c6a700cb07e6c7517cff"
         },
         {
             "event_category": "Football",

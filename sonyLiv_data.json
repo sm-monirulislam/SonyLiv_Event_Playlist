@@ -2,9 +2,9 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "08:00:18 PM 05-12-2026",
-    "total_matches": 15,
-    "live_match": 4,
+    "last_update_time": "09:00:19 PM 05-12-2026",
+    "total_matches": 14,
+    "live_match": 3,
     "matches": [
         {
             "event_category": "Football",
@@ -15,7 +15,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796522167~acl=/*~id=72137974733166311088107850410731~hmac=195b0722b8ba8af57f728fbbf2b25f423ab422ff4e44a308fbc9951067459c70"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796525811~acl=/*~id=80249672899968232685303985125700~hmac=4fca85ffd038c6678347af937003927f3bee39ed51643b15a5ae7db8912eb3e4"
         },
         {
             "event_category": "Football",
@@ -26,7 +26,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [HIN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796522167~acl=/*~id=72137974733166311088107850410731~hmac=195b0722b8ba8af57f728fbbf2b25f423ab422ff4e44a308fbc9951067459c70"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796525811~acl=/*~id=80249672899968232685303985125700~hmac=4fca85ffd038c6678347af937003927f3bee39ed51643b15a5ae7db8912eb3e4"
         },
         {
             "event_category": "Football",
@@ -37,18 +37,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [BEN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796522167~acl=/*~id=72137974733166311088107850410731~hmac=195b0722b8ba8af57f728fbbf2b25f423ab422ff4e44a308fbc9951067459c70"
-        },
-        {
-            "event_category": "Golf",
-            "contentId": "1090557919_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
-            "broadcast_channel": "LIV",
-            "audioLanguageName": "ENG",
-            "event_name": "DP World Tour",
-            "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796522167~acl=/*~id=72137974733166311088107850410731~hmac=195b0722b8ba8af57f728fbbf2b25f423ab422ff4e44a308fbc9951067459c70"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796525811~acl=/*~id=80249672899968232685303985125700~hmac=4fca85ffd038c6678347af937003927f3bee39ed51643b15a5ae7db8912eb3e4"
         },
         {
             "event_category": "Football",

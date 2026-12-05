@@ -2,7 +2,7 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "03:00:23 PM 05-12-2026",
+    "last_update_time": "04:00:22 PM 05-12-2026",
     "total_matches": 12,
     "live_match": 1,
     "matches": [
@@ -15,7 +15,7 @@
             "event_name": "DP World Tour",
             "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796503974~acl=/*~id=40777785501249039015345174338986~hmac=ecb4ea5d00e3eb7f210060af456d7425edc29b2cbd7bbf772552795256a74c08"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796507610~acl=/*~id=05653215926632237414462662812833~hmac=13f50c595c447870bb4dd99a5edaa456061f039ab583d67555cb4133545b79d0"
         },
         {
             "event_category": "Football",

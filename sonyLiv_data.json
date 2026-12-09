@@ -2,31 +2,42 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "07:00:20 PM 09-12-2026",
-    "total_matches": 14,
-    "live_match": 3,
+    "last_update_time": "08:00:22 PM 09-12-2026",
+    "total_matches": 15,
+    "live_match": 4,
     "matches": [
         {
             "event_category": "Football",
-            "contentId": "1090558146_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
+            "contentId": "1090558149_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Odisha FC vs FC Goa - 9 Dec 2026 [ENG]",
+            "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796863781~acl=/*~id=23518855181269181392344275974570~hmac=6c2e500e9adb3202622467f1de7da7159a541938517d68a26283c7b677a24eca"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
         },
         {
             "event_category": "Football",
-            "contentId": "1090558146_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg",
+            "contentId": "1090558149_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "HIN",
             "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Odisha FC vs FC Goa - 9 Dec 2026 [HIN]",
+            "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [HIN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796863781~acl=/*~id=23518855181269181392344275974570~hmac=6c2e500e9adb3202622467f1de7da7159a541938517d68a26283c7b677a24eca"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558149_BEN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "BEN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [BEN]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
         },
         {
             "event_category": "Football",
@@ -37,7 +48,7 @@
             "event_name": "UEFA Youth League 2026-27",
             "match_name": "Arsenal vs Real Madrid - 9 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796863781~acl=/*~id=23518855181269181392344275974570~hmac=6c2e500e9adb3202622467f1de7da7159a541938517d68a26283c7b677a24eca"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796867432~acl=/*~id=64369053368694304273277580763113~hmac=02def9af5049cdeca0727cceefe432c6bb723864827eebb8427b2f2cadfa0642"
         },
         {
             "event_category": "Football",
@@ -46,16 +57,6 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UEFA Champions League 2026-27",
-            "status": "Upcoming",
-            "stream_link": ""
-        },
-        {
-            "event_category": "Football",
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737693855170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27",
             "status": "Upcoming",
             "stream_link": ""
         },
@@ -136,6 +137,16 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27",
+            "status": "Upcoming",
+            "stream_link": ""
+        },
+        {
+            "event_category": "Football",
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030795/1796737693855170_ISL26_Mohun-Bagan_vs_Benguluru_promo_Tonight_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27",
             "status": "Upcoming",
             "stream_link": ""
         },

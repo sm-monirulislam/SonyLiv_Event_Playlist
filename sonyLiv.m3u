@@ -3,10 +3,13 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-09 23:00:22 (BD Time)
-#  Channels Count: 1
+#  Last Updated: 2026-12-10 00:00:21 (BD Time)
+#  Channels Count: 2
 #=================================
 
-#EXTINF:-1 tvg-id="1090558167_ENG" tvg-name="PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg" group-title="Football",PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796878356~acl=/*~id=01043565443486311126976066173130~hmac=0fd58202ccc09ca6132e2e263138b96bce7bc4385c927096c654af6d45cca39c
+#EXTINF:-1 tvg-id="1090558218_ENG" tvg-name="Real Betis vs Como - 9 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg" group-title="Football",Real Betis vs Como - 9 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796881999~acl=/*~id=17484241494816095152280827906615~hmac=9befbad5a41936b4b850e4877bb26189fe819151ecd51bb6ec817df05d5ee05d
+
+#EXTINF:-1 tvg-id="1090558219_ENG" tvg-name="Slovan Bratislava vs Shakhtar Donetsk - 9 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795676140611264_UCL26_Slovan-Bratislava-vs-FC-Shakhtar-Donetsk_live_landscape_thumb.jpg" group-title="Football",Slovan Bratislava vs Shakhtar Donetsk - 9 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2037141/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796881999~acl=/*~id=17484241494816095152280827906615~hmac=9befbad5a41936b4b850e4877bb26189fe819151ecd51bb6ec817df05d5ee05d
 

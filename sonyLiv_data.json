@@ -2,9 +2,9 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "09:00:19 PM 09-12-2026",
-    "total_matches": 16,
-    "live_match": 5,
+    "last_update_time": "10:00:21 PM 09-12-2026",
+    "total_matches": 15,
+    "live_match": 4,
     "matches": [
         {
             "event_category": "Football",
@@ -15,7 +15,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         },
         {
             "event_category": "Football",
@@ -26,7 +26,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [HIN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         },
         {
             "event_category": "Football",
@@ -37,18 +37,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [BEN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
-        },
-        {
-            "event_category": "Football",
-            "contentId": "1090558158_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "UEFA Youth League 2026-27",
-            "match_name": "Arsenal vs Real Madrid - 9 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         },
         {
             "event_category": "Football",
@@ -59,7 +48,7 @@
             "event_name": "UEFA Youth League 2026-27",
             "match_name": "PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796871074~acl=/*~id=75606714429681405828400207433927~hmac=3dd3d7ab218678cb77cb090cb8fe5d06fc213efdcd472b1d24b8509bbc505bc0"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037140/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796874114~acl=/*~id=09074912238595164382685699597327~hmac=2bf7a787f54fd12afb199fccdf190f5900f9a26c7a157f56573f5075d0d13276"
         },
         {
             "event_category": "Football",

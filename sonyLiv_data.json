@@ -2,41 +2,130 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "01:00:20 AM 10-12-2026",
-    "total_matches": 13,
-    "live_match": 2,
+    "last_update_time": "02:00:23 AM 10-12-2026",
+    "total_matches": 18,
+    "live_match": 11,
     "matches": [
         {
             "event_category": "Football",
-            "contentId": "1090558218_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg",
+            "contentId": "1090558279_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "UEFA Champions League 2026-27",
-            "match_name": "Real Betis vs Como - 9 Dec 2026 [ENG]",
+            "match_name": "Arsenal FC vs Real Madrid - 10 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796885639~acl=/*~id=97026241502063439198890524680110~hmac=d8f0936983a9141bd9a74900c0581d87193af520f82d8caf965d2c178e065d2e"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
         },
         {
             "event_category": "Football",
-            "contentId": "1090558219_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795676140611264_UCL26_Slovan-Bratislava-vs-FC-Shakhtar-Donetsk_live_landscape_thumb.jpg",
+            "contentId": "1090558279_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Arsenal FC vs Real Madrid - 10 Dec 2026 [HIN]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558279_TAM",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "TAM",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Arsenal FC vs Real Madrid - 10 Dec 2026 [TAM]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558279_TEL",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "TEL",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Arsenal FC vs Real Madrid - 10 Dec 2026 [TEL]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558279_KAN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "KAN",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Arsenal FC vs Real Madrid - 10 Dec 2026 [KAN]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558290_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "UEFA Champions League 2026-27",
-            "match_name": "Slovan Bratislava vs Shakhtar Donetsk - 9 Dec 2026 [ENG]",
+            "match_name": "Liverpool vs FC Porto - 10 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037141/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796885639~acl=/*~id=97026241502063439198890524680110~hmac=d8f0936983a9141bd9a74900c0581d87193af520f82d8caf965d2c178e065d2e"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
         },
         {
             "event_category": "Football",
-            "contentId": 1090558501,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030748/1796651470537502_champions_league_10dec_landscape_thumbnail.jpg",
+            "contentId": "1090558284_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
-            "event_name": "Upcoming - UEFA Champions League 2026-27",
-            "status": "Upcoming",
-            "stream_link": ""
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Borussia Dortmund vs Inter Milan - 10 Dec 2026 [ENG]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558291_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "PSV vs Atlético de Madrid - 10 Dec 2026 [ENG]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558285_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "LASK vs Fenerbahçe - 10 Dec 2026 [ENG]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558293_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Stuttgart vs LOSC Lille - 10 Dec 2026 [ENG]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
+        },
+        {
+            "event_category": "Football",
+            "contentId": "1090558292_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Lens vs Bodø/Glimt - 10 Dec 2026 [ENG]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779"
         },
         {
             "event_category": "Cricket",
@@ -45,26 +134,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - India vs Indonesia - DP World Women's U19 Asia Cup 2026",
-            "status": "Upcoming",
-            "stream_link": ""
-        },
-        {
-            "event_category": "Football",
-            "contentId": 1090557868,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132866228608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_Tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27",
-            "status": "Upcoming",
-            "stream_link": ""
-        },
-        {
-            "event_category": "Football",
-            "contentId": 1090557874,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796133596773608_UCL26_MD6_Liverpool_vs_Porto_promo_Tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Liverpool vs FC Porto - UEFA Champions League 2026-27",
             "status": "Upcoming",
             "stream_link": ""
         },
@@ -105,16 +174,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026",
-            "status": "Upcoming",
-            "stream_link": ""
-        },
-        {
-            "event_category": "Football",
-            "contentId": 1090557870,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030444/1796118128291114_matchday_6_landscape_thumbnail.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27",
             "status": "Upcoming",
             "stream_link": ""
         },

@@ -2,43 +2,10 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "10:00:40 PM 10-12-2026",
-    "total_matches": 12,
-    "live_match": 4,
+    "last_update_time": "11:00:21 PM 10-12-2026",
+    "total_matches": 9,
+    "live_match": 1,
     "matches": [
-        {
-            "event_category": "Football",
-            "contentId": "1090558429_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796961468~acl=/*~id=59542305452541250627129602897329~hmac=dd66ea25c8335cae1bb2cacb8568d178c182418cae4cf138416774c49ab355a3"
-        },
-        {
-            "event_category": "Football",
-            "contentId": "1090558429_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [HIN]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796961468~acl=/*~id=59542305452541250627129602897329~hmac=dd66ea25c8335cae1bb2cacb8568d178c182418cae4cf138416774c49ab355a3"
-        },
-        {
-            "event_category": "Football",
-            "contentId": "1090558429_TAM",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "TAM",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [TAM]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796961468~acl=/*~id=59542305452541250627129602897329~hmac=dd66ea25c8335cae1bb2cacb8568d178c182418cae4cf138416774c49ab355a3"
-        },
         {
             "event_category": "Football",
             "contentId": "1090558449_ENG",
@@ -48,7 +15,7 @@
             "event_name": "UEFA Conference League 2026-27",
             "match_name": "FC Kairat Almaty vs Universitatea Craiova - MD 5 - 10 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796961468~acl=/*~id=59542305452541250627129602897329~hmac=dd66ea25c8335cae1bb2cacb8568d178c182418cae4cf138416774c49ab355a3"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796965106~acl=/*~id=44843702325495868993233783949343~hmac=2e948cc5429822eaef8d31af223a605c91fa249215e3a85fd6534409f919f0a6"
         },
         {
             "event_category": "Cricket",

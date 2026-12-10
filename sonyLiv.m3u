@@ -3,16 +3,19 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-10 20:00:21 (BD Time)
-#  Channels Count: 3
+#  Last Updated: 2026-12-10 21:00:24 (BD Time)
+#  Channels Count: 4
 #=================================
 
 #EXTINF:-1 tvg-id="1090558429_ENG" tvg-name="Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg" group-title="Football",Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083
+https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
 
 #EXTINF:-1 tvg-id="1090558429_HIN" tvg-name="Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg" group-title="Football",Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
 
 #EXTINF:-1 tvg-id="1090558429_TAM" tvg-name="Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg" group-title="Football",Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796954181~acl=/*~id=39073543110005171755154961056963~hmac=bbd7898e3f62824133fa891d0a41a21db14be8a41f223ccc27f7ef1022db4083
+https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
+
+#EXTINF:-1 tvg-id="1090558449_ENG" tvg-name="FC Kairat Almaty vs Universitatea Craiova - MD 5 - 10 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179556368000042_UECL26_MD5_FC_Kairat_Almaty_vs_Universitatea_Craiova_live_landscape_thumb.jpg" group-title="Football",FC Kairat Almaty vs Universitatea Craiova - MD 5 - 10 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
 

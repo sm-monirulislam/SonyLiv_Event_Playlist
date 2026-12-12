@@ -2,7 +2,7 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "09:00:21 PM 12-12-2026",
+    "last_update_time": "10:00:19 PM 12-12-2026",
     "total_matches": 8,
     "live_match": 2,
     "matches": [
@@ -15,7 +15,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797130609~acl=/*~id=72070562487629139780255496692247~hmac=db1c2c745fdfb1d1cdb32906649ac0c24db55c42fe2d1c25e623ee73de0b2760"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797133644~acl=/*~id=43238473983723348640842986999760~hmac=d1249dac135df497af8f3f8972beae8224b7ae5b1d9916427136109e30db1c51"
         },
         {
             "event_category": "Football",
@@ -26,7 +26,7 @@
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "Inter Kashi vs NorthEast United FC - 12 Dec 2026 [HIN]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797130609~acl=/*~id=72070562487629139780255496692247~hmac=db1c2c745fdfb1d1cdb32906649ac0c24db55c42fe2d1c25e623ee73de0b2760"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797133644~acl=/*~id=43238473983723348640842986999760~hmac=d1249dac135df497af8f3f8972beae8224b7ae5b1d9916427136109e30db1c51"
         },
         {
             "event_category": "Cricket",

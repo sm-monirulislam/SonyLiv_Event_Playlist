@@ -3,10 +3,13 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-12 19:00:19 (BD Time)
-#  Channels Count: 1
+#  Last Updated: 2026-12-12 20:00:19 (BD Time)
+#  Channels Count: 2
 #=================================
 
-#EXTINF:-1 tvg-id="1090559051_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2
+#EXTINF:-1 tvg-id="1090559055_ENG" tvg-name="Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="Football",Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797126973~acl=/*~id=45411058944028927469117771099376~hmac=bc686168bea7ef969547ab91beef0b538174d1ef1a169c8d3752346b701a4b8a
+
+#EXTINF:-1 tvg-id="1090559055_HIN" tvg-name="Inter Kashi vs NorthEast United FC - 12 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="Football",Inter Kashi vs NorthEast United FC - 12 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797126973~acl=/*~id=45411058944028927469117771099376~hmac=bc686168bea7ef969547ab91beef0b538174d1ef1a169c8d3752346b701a4b8a
 

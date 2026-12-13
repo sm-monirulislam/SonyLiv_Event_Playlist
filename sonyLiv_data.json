@@ -2,7 +2,7 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "03:00:20 PM 13-12-2026",
+    "last_update_time": "04:00:19 PM 13-12-2026",
     "total_matches": 6,
     "live_match": 2,
     "matches": [
@@ -15,7 +15,7 @@
             "event_name": "DP World Women's U19 Asia Cup 2026",
             "match_name": "India vs Pakistan - 13 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797198496~acl=/*~id=37037530577677734236603110789582~hmac=e9f699c401895979bdd65d37dd5119bfd64b0803c2be9e4a5d3dddd43f34d704"
         },
         {
             "event_category": "Golf",
@@ -26,7 +26,7 @@
             "event_name": "DP World Tour",
             "match_name": "AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797198496~acl=/*~id=37037530577677734236603110789582~hmac=e9f699c401895979bdd65d37dd5119bfd64b0803c2be9e4a5d3dddd43f34d704"
         },
         {
             "event_category": "Football",

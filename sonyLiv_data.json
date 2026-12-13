@@ -2,20 +2,20 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "02:00:18 PM 13-12-2026",
-    "total_matches": 7,
+    "last_update_time": "03:00:20 PM 13-12-2026",
+    "total_matches": 6,
     "live_match": 2,
     "matches": [
         {
             "event_category": "Cricket",
-            "contentId": "1090559196_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg",
+            "contentId": "1090559214_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "DP World Women's U19 Asia Cup 2026",
-            "match_name": "Indonesia vs Thailand - 13 Dec 2026 [ENG]",
+            "match_name": "India vs Pakistan - 13 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797191829~acl=/*~id=89486528663836809211553163957249~hmac=62c16a17961567710072f8cb8046ad70cd9cabb62f3c655759ea0d8546faedd6"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f"
         },
         {
             "event_category": "Golf",
@@ -26,17 +26,7 @@
             "event_name": "DP World Tour",
             "match_name": "AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797191829~acl=/*~id=89486528663836809211553163957249~hmac=62c16a17961567710072f8cb8046ad70cd9cabb62f3c655759ea0d8546faedd6"
-        },
-        {
-            "event_category": "Cricket",
-            "contentId": 1090558968,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030957/179697250447316_AWCU19_India_vs_Pakistan_Promo_landscape_thumb_today.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - India vs Pakistan - DP World Women's U19 Asia Cup 2026",
-            "status": "Upcoming",
-            "stream_link": ""
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f"
         },
         {
             "event_category": "Football",

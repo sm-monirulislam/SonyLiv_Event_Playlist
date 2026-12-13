@@ -3,25 +3,10 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-13 11:00:17 (BD Time)
-#  Channels Count: 6
+#  Last Updated: 2026-12-13 12:00:18 (BD Time)
+#  Channels Count: 1
 #=================================
 
-#EXTINF:-1 tvg-id="1090559173_ENG" tvg-name="UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="Fight Sports",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f
-
-#EXTINF:-1 tvg-id="1090559173_HIN" tvg-name="UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="Fight Sports",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f
-
-#EXTINF:-1 tvg-id="1090559173_TAM" tvg-name="UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="Fight Sports",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f
-
-#EXTINF:-1 tvg-id="1090559173_TEL" tvg-name="UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="Fight Sports",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f
-
-#EXTINF:-1 tvg-id="1090559173_KAN" tvg-name="UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="Fight Sports",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f
-
 #EXTINF:-1 tvg-id="1090559196_ENG" tvg-name="Indonesia vs Thailand - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="Cricket",Indonesia vs Thailand - 13 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797184562~acl=/*~id=08539140201285543520968726374604~hmac=0be7270f852d43cb0c539be1689e3f4d6dd3a86745d4b3c6307e303c60710627
 

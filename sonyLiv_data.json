@@ -2,65 +2,10 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "11:00:17 AM 13-12-2026",
-    "total_matches": 11,
-    "live_match": 6,
+    "last_update_time": "12:00:18 PM 13-12-2026",
+    "total_matches": 6,
+    "live_match": 1,
     "matches": [
-        {
-            "event_category": "Fight Sports",
-            "contentId": "1090559173_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "UFC 335 - Oliveira vs Lopes",
-            "match_name": "UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-            "event_category": "Fight Sports",
-            "contentId": "1090559173_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "UFC 335 - Oliveira vs Lopes",
-            "match_name": "UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [HIN]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-            "event_category": "Fight Sports",
-            "contentId": "1090559173_TAM",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "TAM",
-            "event_name": "UFC 335 - Oliveira vs Lopes",
-            "match_name": "UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TAM]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-            "event_category": "Fight Sports",
-            "contentId": "1090559173_TEL",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "TEL",
-            "event_name": "UFC 335 - Oliveira vs Lopes",
-            "match_name": "UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TEL]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
-        {
-            "event_category": "Fight Sports",
-            "contentId": "1090559173_KAN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "KAN",
-            "event_name": "UFC 335 - Oliveira vs Lopes",
-            "match_name": "UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [KAN]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
-        },
         {
             "event_category": "Cricket",
             "contentId": "1090559196_ENG",
@@ -70,7 +15,7 @@
             "event_name": "DP World Women's U19 Asia Cup 2026",
             "match_name": "Indonesia vs Thailand - 13 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797180923~acl=/*~id=37775154450578704645754835691321~hmac=bd04354fb3b2e751fc03b0a40b2284f08a62648edebb7314cab2a3499461083f"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797184562~acl=/*~id=08539140201285543520968726374604~hmac=0be7270f852d43cb0c539be1689e3f4d6dd3a86745d4b3c6307e303c60710627"
         },
         {
             "event_category": "Cricket",

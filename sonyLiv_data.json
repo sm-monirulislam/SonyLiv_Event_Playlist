@@ -2,32 +2,10 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "10:00:20 PM 13-12-2026",
-    "total_matches": 6,
-    "live_match": 2,
+    "last_update_time": "11:00:19 PM 13-12-2026",
+    "total_matches": 4,
+    "live_match": 0,
     "matches": [
-        {
-            "event_category": "Football",
-            "contentId": "1090559236_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Churchill Brothers FC vs FC Goa - 13 Dec 2026 [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797220336~acl=/*~id=92579989465645983232629059446102~hmac=980a853f44674206eb419883ebd1ebcedf2ae382e94e2c89d4000725df138df1"
-        },
-        {
-            "event_category": "Football",
-            "contentId": "1090559236_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796237449296912_ISL26_Churchill_BrothersFC_vs_FCGoa_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Churchill Brothers FC vs FC Goa - 13 Dec 2026 [HIN]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797220336~acl=/*~id=92579989465645983232629059446102~hmac=980a853f44674206eb419883ebd1ebcedf2ae382e94e2c89d4000725df138df1"
-        },
         {
             "event_category": "Cricket",
             "contentId": 1090557668,

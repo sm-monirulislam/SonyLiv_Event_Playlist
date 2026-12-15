@@ -3,10 +3,13 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-15 10:00:18 (BD Time)
-#  Channels Count: 1
+#  Last Updated: 2026-12-15 11:00:26 (BD Time)
+#  Channels Count: 2
 #=================================
 
+#EXTINF:-1 tvg-id="1090559343_ENG" tvg-name="India vs Thailand - 15 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="Cricket",India vs Thailand - 15 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d
+
 #EXTINF:-1 tvg-id="1090559312_ENG" tvg-name="3rd T20I - 14 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg" group-title="Cricket",3rd T20I - 14 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797349923~acl=/*~id=42068960667009202446990735512283~hmac=ed8f5b71d1eb5c61d57cbbd196d4b79fc6b37398f5dde5643be54e297ce57624
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797353568~acl=/*~id=72115168559900674644084258911428~hmac=733145b137111d3eab2d1ba875e51a11c95039ad30e507f5adae69a04507fa1d
 

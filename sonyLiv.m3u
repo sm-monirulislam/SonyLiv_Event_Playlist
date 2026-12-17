@@ -3,16 +3,16 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-17 19:00:17 (BD Time)
+#  Last Updated: 2026-12-17 20:00:19 (BD Time)
 #  Channels Count: 3
 #=================================
 
-#EXTINF:-1 tvg-id="1090559617_ENG" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797554741~acl=/*~id=47538731233928907137972445978092~hmac=750e5afb51e2f1a7d57e97eb9aee5caccd5244cfbad6dbd6856bc038d7b924c4
+#EXTINF:-1 tvg-id="1090559618_ENG" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Football",Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797558993~acl=/*~id=11631475623232125342976881331464~hmac=ca3d1a58369290af9ab1c0aa0fe1d0dcf45a4b6cf0e1c909b524d587cda66bc3
 
-#EXTINF:-1 tvg-id="1090559617_HIN" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797554741~acl=/*~id=47538731233928907137972445978092~hmac=750e5afb51e2f1a7d57e97eb9aee5caccd5244cfbad6dbd6856bc038d7b924c4
+#EXTINF:-1 tvg-id="1090559618_HIN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Football",Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797558993~acl=/*~id=11631475623232125342976881331464~hmac=ca3d1a58369290af9ab1c0aa0fe1d0dcf45a4b6cf0e1c909b524d587cda66bc3
 
-#EXTINF:-1 tvg-id="1090559617_BEN" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797554741~acl=/*~id=47538731233928907137972445978092~hmac=750e5afb51e2f1a7d57e97eb9aee5caccd5244cfbad6dbd6856bc038d7b924c4
+#EXTINF:-1 tvg-id="1090559618_BEN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Football",Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797558993~acl=/*~id=11631475623232125342976881331464~hmac=ca3d1a58369290af9ab1c0aa0fe1d0dcf45a4b6cf0e1c909b524d587cda66bc3
 

@@ -2,10 +2,21 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "01:00:20 AM 18-12-2026",
-    "total_matches": 5,
-    "live_match": 0,
+    "last_update_time": "02:00:21 AM 18-12-2026",
+    "total_matches": 6,
+    "live_match": 1,
     "matches": [
+        {
+            "event_category": "Football",
+            "contentId": "1090559634_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Conference League 2026-27",
+            "match_name": "Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]",
+            "status": "Live",
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797580811~acl=/*~id=24582064114681800935232602109707~hmac=8d73d1ca83410c8d715da0f559a4d6b86af4bc541faeb4b41ce68be6fa89d152"
+        },
         {
             "event_category": "Cricket",
             "contentId": 1090559778,

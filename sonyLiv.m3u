@@ -3,10 +3,13 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-18 03:00:25 (BD Time)
-#  Channels Count: 1
+#  Last Updated: 2026-12-18 04:00:25 (BD Time)
+#  Channels Count: 2
 #=================================
 
+#EXTINF:-1 tvg-id="1090559740_ENG" tvg-name="1st ODI - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg" group-title="Cricket",1st ODI - 18 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797587473~acl=/*~id=16728618229511575377517890841025~hmac=f0243919ded2529512b7e3e09911e9f17d7b965d90cf350fd4d2a32bdba7e12b
+
 #EXTINF:-1 tvg-id="1090559634_ENG" tvg-name="Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg" group-title="Football",Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797583837~acl=/*~id=24650129190262243913081094125671~hmac=f8c8e86f9aa1fd4cb439ef2ab697ccf74621da74991b7738bb4b591d927c35a8
+https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797587473~acl=/*~id=16728618229511575377517890841025~hmac=f0243919ded2529512b7e3e09911e9f17d7b965d90cf350fd4d2a32bdba7e12b
 

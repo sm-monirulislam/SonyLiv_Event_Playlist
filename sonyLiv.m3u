@@ -3,10 +3,13 @@
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Channel: https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-18 10:00:19 (BD Time)
-#  Channels Count: 1
+#  Last Updated: 2026-12-18 11:00:21 (BD Time)
+#  Channels Count: 2
 #=================================
 
+#EXTINF:-1 tvg-id="1090559741_ENG" tvg-name="Sri Lanka vs Pakistan - Semi-Final - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka vs Pakistan - Semi-Final - 18 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797612933~acl=/*~id=83978946989724306272868402886316~hmac=d852562196ccdc9da14619c993f069936e5c3dce2f712ee95866fed982e11575
+
 #EXTINF:-1 tvg-id="1090559740_ENG" tvg-name="1st ODI - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg" group-title="Cricket",1st ODI - 18 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797609295~acl=/*~id=33350564946245253711388662716619~hmac=c4e6a7d37b93c53c325399bac54141aa421c1dece051f027313d7f4ee760bad5
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797612933~acl=/*~id=83978946989724306272868402886316~hmac=d852562196ccdc9da14619c993f069936e5c3dce2f712ee95866fed982e11575
 

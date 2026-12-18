@@ -2,7 +2,7 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "09:00:17 AM 18-12-2026",
+    "last_update_time": "10:00:19 AM 18-12-2026",
     "total_matches": 6,
     "live_match": 1,
     "matches": [
@@ -15,7 +15,7 @@
             "event_name": "Bangladesh Women's Tour of New Zealand 2026",
             "match_name": "1st ODI - 18 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797605657~acl=/*~id=63641732987711613157581848167394~hmac=70cd4bca8f26581e9a39de98dc8b055ef1374b9cdc223b5a7ed718ae39e0cc10"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797609295~acl=/*~id=33350564946245253711388662716619~hmac=c4e6a7d37b93c53c325399bac54141aa421c1dece051f027313d7f4ee760bad5"
         },
         {
             "event_category": "Cricket",

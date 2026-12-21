@@ -2,7 +2,7 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "10:00:22 AM 21-12-2026",
+    "last_update_time": "11:00:32 AM 21-12-2026",
     "total_matches": 4,
     "live_match": 1,
     "matches": [
@@ -15,7 +15,7 @@
             "event_name": "Bangladesh Women's Tour of New Zealand 2026",
             "match_name": "2nd ODI - 21 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797868514~acl=/*~id=62768372085286968033434579972454~hmac=fc63f3e10cab3f8011b0ad41808114abd061a19de27f78f135ded2098acbaffd"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797872154~acl=/*~id=27292667639201927041086392805465~hmac=bdbe57c946aa4857513f00349c09bb2d7fae44cbcd231f6ecfd206446cc50c8c"
         },
         {
             "event_category": "Football",

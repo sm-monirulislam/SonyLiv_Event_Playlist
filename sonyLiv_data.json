@@ -2,7 +2,7 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "04:00:22 AM 23-12-2026",
+    "last_update_time": "05:00:23 AM 23-12-2026",
     "total_matches": 6,
     "live_match": 1,
     "matches": [
@@ -15,7 +15,7 @@
             "event_name": "Bangladesh Women's Tour of New Zealand 2026",
             "match_name": "3rd ODI - 23 Dec 2026 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798023556~acl=/*~id=12788167838538986804616918279878~hmac=2aec47a63e62545030f897a656f3c45dec589356cfc9a9173440b4d41f94ac43"
         },
         {
             "event_category": "Cricket",

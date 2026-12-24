@@ -2,20 +2,10 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "01:00:24 AM 25-12-2026",
-    "total_matches": 5,
+    "last_update_time": "02:00:23 AM 25-12-2026",
+    "total_matches": 4,
     "live_match": 0,
     "matches": [
-        {
-            "event_category": "Cricket",
-            "contentId": 1090560491,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031387/1797947137831232_Vaibhav-Sooryavanshi-_25th-December_Promo_landscape.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - Vaibhav Sooryavanshi - DP World Asia Cup Rising Stars Men's 2026",
-            "status": "Upcoming",
-            "stream_link": ""
-        },
         {
             "event_category": "Football",
             "contentId": 1090560411,

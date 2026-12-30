@@ -2,21 +2,10 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "02:00:22 PM 30-12-2026",
-    "total_matches": 7,
-    "live_match": 1,
+    "last_update_time": "03:00:25 PM 30-12-2026",
+    "total_matches": 6,
+    "live_match": 0,
     "matches": [
-        {
-            "event_category": "Cricket",
-            "contentId": "1090560781_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "Men's Super Smash 2026/27",
-            "match_name": "Northern Brave vs Central Stags - 30 Dec 2026  [ENG]",
-            "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660643~acl=/*~id=64985321790534956419975699839757~hmac=ddc8d4d7575ad8324eb2e449196c3931a0a5c092ff22d5317532389f67dcd416"
-        },
         {
             "event_category": "Cricket",
             "contentId": 1090560866,

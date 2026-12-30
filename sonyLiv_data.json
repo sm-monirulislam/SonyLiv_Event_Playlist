@@ -2,20 +2,20 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "10:00:24 AM 30-12-2026",
+    "last_update_time": "11:00:32 AM 30-12-2026",
     "total_matches": 7,
     "live_match": 1,
     "matches": [
         {
             "event_category": "Cricket",
-            "contentId": "1090560780_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg",
+            "contentId": "1090560781_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
-            "event_name": "Women's Super Smash 2026/27",
-            "match_name": "Northern Brave vs Central Hinds - 30 Dec 2026  [ENG]",
+            "event_name": "Men's Super Smash 2026/27",
+            "match_name": "Northern Brave vs Central Stags - 30 Dec 2026  [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798646104~acl=/*~id=85052477848909795332832301554150~hmac=2fcd8cf8874660c7adb308ef617b0c3294fcbab172601d64fb7d69868448f710"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798649736~acl=/*~id=67639817091021951649710186654732~hmac=bc9ff80c5884ea1ed3007dea5f90d88f25deef3ca44873f358fbba8ab709cdd4"
         },
         {
             "event_category": "Cricket",

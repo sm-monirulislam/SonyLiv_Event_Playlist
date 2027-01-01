@@ -2,8 +2,8 @@
     "name": "SonyLiv Match Data",
     "owner": "Monirul Islam",
     "telegram": "https://t.me/monirul_Islam_SM",
-    "last_update_time": "11:00:16 AM 01-01-2027",
-    "total_matches": 8,
+    "last_update_time": "12:00:32 PM 01-01-2027",
+    "total_matches": 7,
     "live_match": 1,
     "matches": [
         {
@@ -15,7 +15,7 @@
             "event_name": "United Cup 2027",
             "match_name": "Day 1 - 1 Jan 2027 [ENG]",
             "status": "Live",
-            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822252~acl=/*~id=12420525384345073745190717609207~hmac=3dc3998a93bfa9fbe3093bc25a867554567fea3e748c591b18c1e9c383ad02bd"
+            "stream_link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798825843~acl=/*~id=54848065751143892706496562313786~hmac=786f58323348d174d7370f6a32d667331c8941c582a300eb4e19ea74c7a16630"
         },
         {
             "event_category": "Football",
@@ -24,16 +24,6 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - MG Indian Super League 2026-27",
-            "status": "Upcoming",
-            "stream_link": ""
-        },
-        {
-            "event_category": "Cricket",
-            "contentId": 1090560866,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031597/1798553199155339_26Ke_khaas_26_dated_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - 26 Ke Special 26",
             "status": "Upcoming",
             "stream_link": ""
         },
